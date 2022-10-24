@@ -5,9 +5,9 @@ grobe Pläne am Whiteboard<br>
 Einteilung der einzelnen Aufgaben<br>
 Umsetzung der ersten Schritte<br>
 
-Dienstag, 25.10.22
+<br>
 
-Tagesziel:
+Dienstag, 25.10.22
 
 ...
 ...
@@ -16,16 +16,12 @@ Tagesziel:
 
 Mittwoch, 26.10.22
 
-Tagesziel:
-
 ...
 ...
 ...
 ...
 
 Donnertag, 27.10.22
-
-Tagesziel:
 
 ...
 ...
@@ -34,11 +30,7 @@ Tagesziel:
 
 Freitag, 28.10.22
 
-Tagesziel:
-
 ...
 ...
 ...
 ...
-
-Endergebnis und Fazit:
