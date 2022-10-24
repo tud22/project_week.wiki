@@ -1,8 +1,3 @@
-Dokumentation vom Projekt “Schiffe versenken”
-Teilnehmer: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
-Dokumentiert von: Florian Herold
-
-
 Montag, 24.10.22
 
 Tagesziel: Grundstruktur und Grundfunktionalität
