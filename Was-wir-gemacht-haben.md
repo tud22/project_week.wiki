@@ -1,8 +1,6 @@
 Montag, 24.10.22
 
-Tagesziel: Grundstruktur und Grundfunktionalität
-
-Gruppenbildung
+Gruppenbildung<br>
 grobe Pläne am Whiteboard
 Einteilung der einzelnen Aufgaben
 Umsetzung der ersten Schritte
