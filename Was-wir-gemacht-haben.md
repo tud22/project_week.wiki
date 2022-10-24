@@ -1,9 +1,9 @@
 Montag, 24.10.22
 
 Gruppenbildung<br>
-grobe Pläne am Whiteboard
-Einteilung der einzelnen Aufgaben
-Umsetzung der ersten Schritte
+grobe Pläne am Whiteboard<br>
+Einteilung der einzelnen Aufgaben<br>
+Umsetzung der ersten Schritte<br>
 
 Dienstag, 25.10.22
 
