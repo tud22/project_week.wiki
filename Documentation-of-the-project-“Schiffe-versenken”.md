@@ -1,15 +1,15 @@
 
-Teilnehmer: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
+Attendees: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
 <br>
-Dokumentiert von: Florian Herold
+Documented by: Florian Herold
 
 <br>
 
-### **Montag, 24.10.22**
+### **Monday, 24.10.22**
 
-  *Tagesziel:		Grundstruktur und Grundfunktionalität*
+  *Goal of the Day:		basic structure and basic functionality*
 
-**Erledigte Aufgaben**
+**Completed Tasks**
 - Gruppenbildung
 - grobe Pläne am Whiteboard
 - Einteilung der einzelnen Aufgaben
