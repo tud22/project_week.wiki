@@ -27,7 +27,7 @@ Dokumentiert von: Florian Herold
 
 <br>
 
-<mark> **Dienstag, 25.10.22**</mark>
+**Dienstag, 25.10.22**
 
 *Tagesziel:   erweiterbares Spielfeld, impl. zur GUI*
 <br>
@@ -38,7 +38,7 @@ Dokumentiert von: Florian Herold
 
 <br>
 
-<mark> **Mittwoch, 26.10.22**</mark>
+**Mittwoch, 26.10.22**
 
 *Tagesziel:*
 <br>
@@ -49,7 +49,7 @@ Dokumentiert von: Florian Herold
 
 <br>
 
-<mark> **Donnertag, 27.10.22** </mark>
+**Donnertag, 27.10.22**
 
 *Tagesziel:*
 <br>
@@ -60,7 +60,7 @@ Dokumentiert von: Florian Herold
 
 <br>
 
-<mark> **Freitag, 28.10.22** </mark>
+**Freitag, 28.10.22**
 
 *Tagesziel:*
 <br>
