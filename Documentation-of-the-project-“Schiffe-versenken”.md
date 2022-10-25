@@ -10,20 +10,20 @@ Documented by: Florian Herold
   *Goal of the Day: basic structure and basic functionality*
 
 **Completed Tasks**
-- Group formation
-- plan on a whiteboard
--  of the individual tasks
+- form Groups
+- some planing on a whiteboard
+- decide on the individual tasks
 - program and write the first steps
 - merging of the different files
 
 
- **Endergebnis Montag:**
+ **Result Monday:**
 
-- Klassen "Coordinate" und "Schiff" definiert<br>
-- Spielfeld kann generiet werden (dict)<br>
-- Verfügbare felder werden geprüft<br>
-- Schiffe können autonom plaziert werden<br>
-- Schiffe können versenkt werden<br>
+- Klassen "Coordinate" und "Schiff" definiert
+- Spielfeld kann generiet werden (dict)
+- Verfügbare felder werden geprüft
+- Schiffe können autonom plaziert werden
+- Schiffe können versenkt werden
 <br>
 
 ### **Dienstag, 25.10.22**
