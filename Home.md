@@ -1,1 +1,1 @@
-.
+#Für Unsere Dokumentation bitte anderes Verzeichnis öffen!
