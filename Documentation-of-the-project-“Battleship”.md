@@ -29,7 +29,7 @@
 - Teammeeting and group-formation
 - worked together and alone on different tasks
 - switched GUI from TKinter to HTML/CSS
-- change Languages 
+- change Languages from german to english
 
 **Results Tuesday**
 - .
