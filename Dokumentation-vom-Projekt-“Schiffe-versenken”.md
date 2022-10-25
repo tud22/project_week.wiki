@@ -8,7 +8,9 @@ Dokumentiert von: Florian Herold
 ### **Montag, 24.10.22**
 
   *Tagesziel:		Grundstruktur und Grundfunktionalität*
+
 <br>
+
 gemacht:
 - Gruppenbildung
 - grobe Pläne am Whiteboard
