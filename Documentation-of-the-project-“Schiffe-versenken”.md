@@ -19,24 +19,24 @@ Documented by: Florian Herold
 
  **Result Monday:**
 
-- Klassen "Coordinate" und "Schiff" definiert
-- Spielfeld kann generiet werden (dict)
-- Verfügbare felder werden geprüft
-- Schiffe können autonom plaziert werden
-- Schiffe können versenkt werden
+- define Class "Coordinate" and "Schiff"
+- Playing board can be generated (dict)
+- program can check available fields
+- Ships can be placed automaticly
+- Ships can be shot and can sink
 <br>
 
-### **Dienstag, 25.10.22**
+### **tuesday, 25.10.22**
 
-*Tagesziel:   Erweiterbares Spielfeld, Implementierung mit der GUI*
+*Goal of the Day:   Expandable playing field, implementation with the GUI*
 
-**Erledigte Aufgaben**
-- Teammeeting und Gruppenaufteilung
-- vereinzelt zusammen und alleine gearbeitet
-- GUI von TKinter auf HTML/CSS gewechselt
+**Completed Tasks**
+- Teammeeting and group-formation
+- worked together and alone on different tasks
+- switched GUI from TKinter to HTML/CSS
 - 
 
-**Endergebnisse Dienstag**
+**Results Tuesday**
 
 <br>
 
