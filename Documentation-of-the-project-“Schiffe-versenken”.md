@@ -7,14 +7,14 @@ Documented by: Florian Herold
 
 ### **Monday, 24.10.22**
 
-  *Goal of the Day:		basic structure and basic functionality*
+  *Goal of the Day: basic structure and basic functionality*
 
 **Completed Tasks**
 - Group formation
-- planing on whiteboard
-- Classification of the individual tasks
-- Implementation of the first steps
-- first merging of the different files
+- plan on a whiteboard
+-  of the individual tasks
+- program and write the first steps
+- merging of the different files
 
 
  **Endergebnis Montag:**
