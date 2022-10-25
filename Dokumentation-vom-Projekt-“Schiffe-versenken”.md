@@ -30,7 +30,10 @@ Dokumentiert von: Florian Herold
 ### **Dienstag, 25.10.22**
 
 *Tagesziel:   erweiterbares Spielfeld, impl. zur GUI*
+
 <br>
+
+**Erledigte Aufgaben**
 - Teammeeting und Gruppenaufteilung
 - vereinzelt zusammen und alleine gearbeitet
 - GUI von TKinter auf HTML/CSS gewechselt
