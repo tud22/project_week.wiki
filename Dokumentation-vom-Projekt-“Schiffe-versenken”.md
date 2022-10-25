@@ -9,6 +9,7 @@ Dokumentiert von: Florian Herold
 
   *Tagesziel:		Grundstruktur und Grundfunktionalität*
 <br>
+gemacht:
 - Gruppenbildung
 - grobe Pläne am Whiteboard
 - Einteilung der einzelnen Aufgaben
