@@ -26,10 +26,11 @@
 *Goal of the Day:   Expandable playing field, implementation with the GUI*
 
 **Completed Tasks**
-- Teammeeting and group-formation
+- Team meeting and group-formation
 - worked together and alone on different tasks
-- switched GUI from TKinter to HTML/CSS
-- change Languages from german to english
+- change Languages from German to English
+- preparing multiplayer
+- switched GUI-language from TKinter to HTML/CSS
 
 **Results Tuesday**
 - .
