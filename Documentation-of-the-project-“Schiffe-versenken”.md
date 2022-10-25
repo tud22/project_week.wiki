@@ -3,8 +3,6 @@
 <br>
 **Documented by:** Florian Herold
 
-<br>
-
 ### **Monday, 24.10.22**
 
   *Goal of the Day: basic structure and basic functionality*
