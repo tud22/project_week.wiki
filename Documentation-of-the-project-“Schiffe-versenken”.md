@@ -10,11 +10,12 @@ Documented by: Florian Herold
   *Goal of the Day:		basic structure and basic functionality*
 
 **Completed Tasks**
-- Gruppenbildung
-- grobe Pläne am Whiteboard
-- Einteilung der einzelnen Aufgaben
-- Umsetzung der ersten Schritte
-- erstes Zusammenführen der verschiedenen Dateien
+- Group formation
+- planing on whiteboard
+- Classification of the individual tasks
+- Implementation of the first steps
+- first merging of the different files
+
 
  **Endergebnis Montag:**
 
