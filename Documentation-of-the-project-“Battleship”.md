@@ -1,6 +1,8 @@
-**Attendees:** <br> - Florian Mros <br> - Florian Herold <br> - Tim Stache <br> - Richard Rasch <br>
+**Attendees:** <br> - Florian Mros, Florian Herold <br> - Tim Stache, Richard Rasch <br>
 <br>
 **Documented by:** <br> - Florian Herold <br>
+
+---
 
 ### **Monday, 24.10.22**
 *Goal of the Day: basic structure and basic functionality*
