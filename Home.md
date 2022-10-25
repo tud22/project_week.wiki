@@ -1,66 +1,75 @@
+
 Teilnehmer: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
+<br>
 Dokumentiert von: Florian Herold
 
-Montag, 24.10.22
+<br>
 
-Tagesziel: Grundstruktur und Grundfunktionalität
+### **Montag, 24.10.22**
 
-Erledigte Aufgaben
+  *Tagesziel:		Grundstruktur und Grundfunktionalität*
 
-    Gruppenbildung
-    grobe Pläne am Whiteboard
-    Einteilung der einzelnen Aufgaben
-    Umsetzung der ersten Schritte
-    erstes Zusammenführen der verschiedenen Dateien
+**Erledigte Aufgaben**
+- Gruppenbildung
+- grobe Pläne am Whiteboard
+- Einteilung der einzelnen Aufgaben
+- Umsetzung der ersten Schritte
+- erstes Zusammenführen der verschiedenen Dateien
 
-Endergebnis Montag:
+ **Endergebnis Montag:**
 
-    Klassen "Coordinate" und "Schiff" definiert
-    Spielfeld kann generiet werden (dict)
-    Verfügbare felder werden geprüft
-    Schiffe können autonom plaziert werden
-    Schiffe können versenkt werden
+- Klassen "Coordinate" und "Schiff" definiert<br>
+- Spielfeld kann generiet werden (dict)<br>
+- Verfügbare felder werden geprüft<br>
+- Schiffe können autonom plaziert werden<br>
+- Schiffe können versenkt werden<br>
+<br>
 
+### **Dienstag, 25.10.22**
 
-Dienstag, 25.10.22
+*Tagesziel:   erweiterbares Spielfeld, impl. zur GUI*
 
-Tagesziel: erweiterbares Spielfeld, impl. zur GUI
+<br>
 
-Erledigte Aufgaben
+**Erledigte Aufgaben**
+- Teammeeting und Gruppenaufteilung
+- vereinzelt zusammen und alleine gearbeitet
+- GUI von TKinter auf HTML/CSS gewechselt
+- 
 
-    Teammeeting und Gruppenaufteilung
-    vereinzelt zusammen und alleine gearbeitet
-    GUI von TKinter auf HTML/CSS gewechselt
+<br>
 
+### **Mittwoch, 26.10.22**
 
-Mittwoch, 26.10.22
+*Tagesziel:*
+<br>
+- ...
+- ...
+- ...
+- ...
 
-Tagesziel:
+<br>
 
-    ...
-    ...
-    ...
-    ...
+### **Donnertag, 27.10.22**
 
+*Tagesziel:*
+<br>
+- ...
+- ...
+- ...
+- ...
 
-Donnertag, 27.10.22
+<br>
 
-Tagesziel:
+### **Freitag, 28.10.22**
 
-    ...
-    ...
-    ...
-    ...
+*Tagesziel:*
+<br>
+- ...
+- ...
+- ...
+- ...
 
+<br>
 
-Freitag, 28.10.22
-
-Tagesziel:
-
-    ...
-    ...
-    ...
-    ...
-
-
-Endergebnis und Fazit:
+## Endergebnis und Fazit:
