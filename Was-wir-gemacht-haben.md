@@ -15,10 +15,7 @@ Dokumentiert von: Florian Herold
 - Umsetzung der ersten Schritte
 - erstes Zusammenführen der verschiedenen Dateien
 
-
-
-
-### Endergebnis Montag:
+ Endergebnis Montag:
 
 - Klassen "Coordinate" und "Schiff" definiert<br>
 - Spielfeld kann generiet werden (dict)<br>
