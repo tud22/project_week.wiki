@@ -21,12 +21,12 @@
 
 - define Class "Coordinate" and "Schiff"
 - Playing board can be generated (dict)
-- program can check available fields
-- Ships can be placed automaticly
+- the program can check available fields
+- Ships can be placed automatically
 - Ships can be shot and can sink
 <br>
 
-### **tuesday, 25.10.22**
+### **Tuesday, 25.10.22**
 
 *Goal of the Day:   Expandable playing field, implementation with the GUI*
 
@@ -34,7 +34,7 @@
 - Teammeeting and group-formation
 - worked together and alone on different tasks
 - switched GUI from TKinter to HTML/CSS
-- 
+- change Languages 
 
 **Results Tuesday**
 
