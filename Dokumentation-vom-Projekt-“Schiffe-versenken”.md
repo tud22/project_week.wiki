@@ -24,9 +24,6 @@ Dokumentiert von: Florian Herold
 - Schiffe können versenkt werden<br>
 <br>
 
-
-<br>
-
 ### **Dienstag, 25.10.22**
 
 *Tagesziel:   erweiterbares Spielfeld, impl. zur GUI*
