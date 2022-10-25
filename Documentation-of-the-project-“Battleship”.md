@@ -17,7 +17,7 @@
  **Result Monday:**
 
 - define Class "Coordinate" and "Schiff"
-<mark> - Playing board can be generated (dict) </mark>
+- Playing board can be generated (dict)
 - the program can check available fields
 - Ships can be placed automatically
 - Ships can be shot and can sink
