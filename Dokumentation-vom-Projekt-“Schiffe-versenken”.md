@@ -11,7 +11,7 @@ Dokumentiert von: Florian Herold
 
 <br>
 
-gemacht:
+**Erledigte Aufgaben**
 - Gruppenbildung
 - grobe Pläne am Whiteboard
 - Einteilung der einzelnen Aufgaben
