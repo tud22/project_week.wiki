@@ -1,10 +1,9 @@
-
 Attendees: Florian Mros, Florian Herold, Tim Stache, Richard Rasch <br>
 Documented by: Florian Herold
 <br>
 ### **Monday, 24.10.22**
 
-  *Goal of the Day: basic structure and basic functionality*
+*Goal of the Day: basic structure and basic functionality*
 
 **Completed Tasks**
 - form Groups
