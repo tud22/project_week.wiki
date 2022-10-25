@@ -1,7 +1,7 @@
 
-**Attendees:** Florian Mros, Florian Herold, Tim Stache, Richard Rasch
+Attendees: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
 <br>
-**Documented by:** Florian Herold
+Documented by: Florian Herold
 
 ### **Monday, 24.10.22**
 
