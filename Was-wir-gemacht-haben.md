@@ -5,7 +5,7 @@ Dokumentiert von: Florian Herold
 
 <br>
 
-<mark> **Montag, 24.10.22**</mark>
+### **Montag, 24.10.22**
 
   *Tagesziel:		Grundstruktur und Grundfunktionalität*
 <br>
