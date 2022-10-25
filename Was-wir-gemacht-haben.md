@@ -15,6 +15,19 @@ Dokumentiert von: Florian Herold
 - Umsetzung der ersten Schritte
 - erstes Zusammenführen der verschiedenen Dateien
 
+
+
+
+### Endergebnis Montag:
+
+- Klassen "Coordinate" und "Schiff" definiert<br>
+- Spielfeld kann generiet werden (dict)<br>
+- Verfügbare felder werden geprüft<br>
+- Schiffe können autonom plaziert werden<br>
+- Schiffe können versenkt werden<br>
+<br>
+
+
 <br>
 
 <mark> **Dienstag, 25.10.22**</mark>
@@ -62,17 +75,5 @@ Dokumentiert von: Florian Herold
 <br>
 
 ## Endergebnis und Fazit:
-
-
-
-
-### Endergebnis Montag:
-
-- Klassen "Coordinate" und "Schiff" definiert<br>
-- Spielfeld kann generiet werden (dict)<br>
-- Verfügbare felder werden geprüft<br>
-- Schiffe können autonom plaziert werden<br>
-- Schiffe können versenkt werden<br>
-<br>
 
 
