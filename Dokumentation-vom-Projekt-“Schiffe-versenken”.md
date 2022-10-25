@@ -1,4 +1,4 @@
-# Dokumentation vom Projekt “Schiffe versenken”
+
 Teilnehmer: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
 <br>
 Dokumentiert von: Florian Herold
