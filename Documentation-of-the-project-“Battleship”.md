@@ -1,4 +1,4 @@
-Attendees: Florian Mros, Florian Herold, Tim Stache, Richard Rasch <br>
+Attendees: <br>Florian Mros, Florian Herold, Tim Stache, Richard Rasch <br>
 Documented by: Florian Herold <br>
 
 ### **Monday, 24.10.22**
