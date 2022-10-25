@@ -11,7 +11,7 @@
 
 **Completed Tasks**
 - form Groups
-- some planing on a whiteboard
+- some planing on the whiteboard
 - decide on the individual tasks
 - program and write the first steps
 - merging of the different files
