@@ -30,8 +30,8 @@ Dokumentiert von: Florian Herold
 <br>
 - Teammeeting und Gruppenaufteilung
 - vereinzelt zusammen und alleine gearbeitet
-- Zusammenführen Funktionen und GUI
-- ...
+- GUI von TKinter auf HTML/CSS gewechselt
+- 
 
 <br>
 
