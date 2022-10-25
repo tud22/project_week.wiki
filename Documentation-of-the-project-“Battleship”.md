@@ -1,8 +1,7 @@
 Attendees: Florian Mros, Florian Herold, Tim Stache, Richard Rasch <br>
-Documented by: Florian Herold
-<br>
-### **Monday, 24.10.22**
+Documented by: Florian Herold <br>
 
+### **Monday, 24.10.22**
 *Goal of the Day: basic structure and basic functionality*
 
 **Completed Tasks**
@@ -12,7 +11,6 @@ Documented by: Florian Herold
 - program and write the first steps
 - merging of the different files
 
-
  **Result Monday:**
 
 - define Class "Coordinate" and "Schiff"
@@ -20,10 +18,8 @@ Documented by: Florian Herold
 - the program can check available fields
 - Ships can be placed automatically
 - Ships can be shot and can sink
-<br>
 
 ### **Tuesday, 25.10.22**
-
 *Goal of the Day:   Expandable playing field, implementation with the GUI*
 
 **Completed Tasks**
@@ -33,21 +29,26 @@ Documented by: Florian Herold
 - change Languages 
 
 **Results Tuesday**
+- .
+- .
+- .
 
-<br>
+### **Wednesday, 26.10.22**
+*Goal of the Day:*
 
-### **Mittwoch, 26.10.22**
-
-*Tagesziel:*
-<br>
+**Completed Tasks**
 - ...
 - ...
 - ...
 - ...
 
-<br>
+**Results Wednesday**
+- .
+- .
+- .
 
-### **Donnertag, 27.10.22**
+
+### **Thursday, 27.10.22**
 
 *Tagesziel:*
 <br>
