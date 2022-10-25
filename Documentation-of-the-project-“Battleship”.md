@@ -49,25 +49,32 @@ Documented by: Florian Herold <br>
 
 
 ### **Thursday, 27.10.22**
+*Goal of the Day:*
 
-*Tagesziel:*
-<br>
-- ...
-- ...
-- ...
-- ...
-
-<br>
-
-### **Freitag, 28.10.22**
-
-*Tagesziel:*
-<br>
+**Completed Tasks**
 - ...
 - ...
 - ...
 - ...
 
-<br>
+**Results Thursday**
+- .
+- .
+- .
 
-## Endergebnis und Fazit:
+
+### **Friday, 27.10.22**
+*Goal of the Day:*
+
+**Completed Tasks**
+- ...
+- ...
+- ...
+- ...
+
+**Results Friday**
+- .
+- .
+- .
+
+## The end result and our conclusion:
