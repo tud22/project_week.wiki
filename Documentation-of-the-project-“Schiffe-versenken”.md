@@ -1,5 +1,5 @@
 
-Attendees: Florian Mros, Florian Herold, Tim Stache, Richard Rasch
+**Attendees:** Florian Mros, Florian Herold, Tim Stache, Richard Rasch
 <br>
 Documented by: Florian Herold
 
