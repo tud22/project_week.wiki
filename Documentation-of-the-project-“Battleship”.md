@@ -33,9 +33,11 @@
 - switched GUI-language from TKinter to HTML/CSS
 
 **Results Tuesday**
-- .
-- .
-- .
+- Spielfeld wurde erweitert
+- Funk. Umwandlung Z in B und B in Z
+- Funk. ignores numbers in string
+- Server mit Domain
+- C and P switch aktions
 
 ### **Wednesday, 26.10.22**
 *Goal of the Day:*
