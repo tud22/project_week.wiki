@@ -27,7 +27,7 @@ Dokumentiert von: Florian Herold
 
 ### **Dienstag, 25.10.22**
 
-*Tagesziel:   erweiterbares Spielfeld, impl. zur GUI*
+*Tagesziel:   Erweiterbares Spielfeld, Implementierung mit der GUI*
 
 <br>
 
