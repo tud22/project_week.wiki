@@ -29,13 +29,13 @@ Dokumentiert von: Florian Herold
 
 *Tagesziel:   Erweiterbares Spielfeld, Implementierung mit der GUI*
 
-<br>
-
 **Erledigte Aufgaben**
 - Teammeeting und Gruppenaufteilung
 - vereinzelt zusammen und alleine gearbeitet
 - GUI von TKinter auf HTML/CSS gewechselt
 - 
+
+**Endergebnisse Dienstag**
 
 <br>
 
