@@ -1,1 +1,1 @@
-Welcome to the project_week wiki!
+### Für Unsere Dokumentation bitte Anderes Verzeichnis öffnen!
