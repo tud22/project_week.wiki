@@ -35,7 +35,7 @@
 **Results Tuesday**
 - playing board can be extended
 - a funk. that can convert num. in let. and back
-- Server to play on with a Domain
+- the basics to create a server
 - Computer and Player take turns
 
 ### **Wednesday, 26.10.22**
