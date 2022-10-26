@@ -22,6 +22,8 @@
 - Ships can be placed automatically
 - Ships can be shot and can sink
 
+---
+
 ### **Tuesday, 25.10.22**
 *Goal of the Day:   Expandable playing field, implementation with the GUI*
 
@@ -38,6 +40,8 @@
 - the basics to create a server
 - Computer and Player take turns
 
+---
+
 ### **Wednesday, 26.10.22**
 *Goal of the Day: finishing GUI and create a Server*
 
@@ -52,6 +56,7 @@
 - .
 - .
 
+---
 
 ### **Thursday, 27.10.22**
 *Goal of the Day:*
@@ -67,6 +72,7 @@
 - .
 - .
 
+---
 
 ### **Friday, 27.10.22**
 *Goal of the Day:*
@@ -81,5 +87,7 @@
 - .
 - .
 - .
+
+---
 
 ## The end result and our conclusion:
