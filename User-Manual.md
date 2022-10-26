@@ -1,5 +1,5 @@
 ### Goal of the Game
-Send your opponent's fleet to the bottom of the sea. Once that's done, you're friendly to each other again. It's just a game.
+Send your opponent's fleet to the bottom of the sea. Once that's done, you're friendly to each other again. (It's just a game)
 
 ### Startup
 Each player gets his own playing board. Next you distribute your fleet on your playing board.
