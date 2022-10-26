@@ -39,13 +39,13 @@
 - Computer and Player take turns
 
 ### **Wednesday, 26.10.22**
-*Goal of the Day:*
+*Goal of the Day: finishing GUI and create Server*
 
 **Completed Tasks**
-- ...
-- ...
-- ...
-- ...
+- meeting and division of tasks
+- wrote the user manual
+- wrote the About-page
+- more work on the GUI
 
 **Results Wednesday**
 - .
