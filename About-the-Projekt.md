@@ -1,1 +1,9 @@
-very much
+### Design-Choices 
+
+In our project we decided to use the programming language "Python", because we all have the <br> 
+most experience programming with Python. <br>
+Sadly, while programming the GUI, we noticed, that choosing another language would have been better. <br>
+
+The Design/GUI was originally planned to run on TKinter. But soon we realized, that this is too complicated. <br>
+Because none of us has ever worked with this Software. So we agreed on using HTML/CSS. <br>
+
