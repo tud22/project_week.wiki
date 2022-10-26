@@ -2,4 +2,10 @@
 
 ### Goal of the Game
 
-### Start
+### Startup
+
+### First Step
+
+### How the game proceed
+
+### How the game Ends
