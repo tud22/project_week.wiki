@@ -1,1 +1,0 @@
-Um Unsere Dokumentation zu sehen, bitte Anderes Verzeichnis öffnen!
