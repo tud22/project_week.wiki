@@ -43,7 +43,7 @@
 ---
 
 ### **Wednesday, 26.10.22**
-*Goal of the Day: finishing GUI and create a Server*
+*Goal of the Day: finishing GUI, maybe start working on server*
 
 **Completed Tasks**
 - meeting and division of tasks
@@ -52,20 +52,20 @@
 - more work on the GUI
 
 **Results Wednesday**
-- .
-- .
-- .
+- GUI improved
+- About- and Manuel-Page complete
+- first steps on the server
 
 ---
 
 ### **Thursday, 27.10.22**
-*Goal of the Day:*
+*Goal of the Day: create a Server, implementation *
 
 **Completed Tasks**
-- ...
-- ...
-- ...
-- ...
+- formed groups
+- worked on the GUI
+- wrote some Pyscript
+- 
 
 **Results Thursday**
 - .
