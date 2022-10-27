@@ -1,7 +1,6 @@
 ### The Game consists of
 - The playing board
 - One Shoot-Button, Two Boat-Coordinates-Buttons, Score, four Boat-Buttons <br>
-- _ one-field-boats, _ two-field-boats, _ three-field-boats, _ four-field-boats <br>
 
 ### Goal of the Game
 Shoot all your enemies boats.
