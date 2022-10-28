@@ -1,3 +1,5 @@
+
+![dbglkuekufref](https://user-images.githubusercontent.com/115714438/198557373-1c543c4d-b846-44a2-8948-327f7c47581d.jpg)
 ### Design-Choices 
 
 In our project we decided to use the programming language "Python", because we all have the <br> 
