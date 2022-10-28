@@ -1,7 +1,3 @@
-
-![ofjgtr](https://user-images.githubusercontent.com/115714438/198558495-9537c022-253d-4259-8f19-b264264a01d5.jpg)
-
-![dbglkuekufref](https://user-images.githubusercontent.com/115714438/198557373-1c543c4d-b846-44a2-8948-327f7c47581d.jpg)
 ### Design-Choices 
 
 In our project we decided to use the programming language "Python", because we all have the <br> 
