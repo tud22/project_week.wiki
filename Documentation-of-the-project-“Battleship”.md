@@ -85,11 +85,6 @@
 - ...
 
 **Results Friday**
-- .
-- .
-- .
-
----
-
-## The end result and our conclusion:
-
+- fixed many bugs and errors
+- we gave up
+- sorry
