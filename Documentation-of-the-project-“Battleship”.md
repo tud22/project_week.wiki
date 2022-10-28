@@ -65,7 +65,7 @@
 - formed groups
 - worked on the GUI
 - wrote some Pyscript
-- 
+- Bug fixing 
 
 **Results Thursday**
 - finished GUI
@@ -79,7 +79,7 @@
 
 **Completed Tasks**
 - last group-meeting
-- ...
+- Bug fixing
 - ...
 - ...
 
