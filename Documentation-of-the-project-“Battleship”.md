@@ -68,17 +68,17 @@
 - 
 
 **Results Thursday**
-- .
-- .
-- .
+- finished GUI
+- because of time pressure we discarded our idea to create a server
+- made the code more readable
 
 ---
 
 ### **Friday, 27.10.22**
-*Goal of the Day:*
+*Goal of the Day: finish the project*
 
 **Completed Tasks**
-- ...
+- last group-meeting
 - ...
 - ...
 - ...
