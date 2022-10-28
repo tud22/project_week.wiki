@@ -1,4 +1,3 @@
----
 ### Design-Choices 
 In our project we decided to use the programming language "Python", because we all have the <br> 
 most experience programming with Python. <br>
