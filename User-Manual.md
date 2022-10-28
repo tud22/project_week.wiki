@@ -1,5 +1,5 @@
 ### The Game consists of
-- The playing board with 100 fields
+- The playing board with 100 fields with the name from A0 to J9
 - Your Score, Enemies Score, The Shoot-Button, The Boat-Coordinates-Buttons, The Boat-selection-Buttons <br>
 
 ### Goal of the Game
@@ -22,4 +22,6 @@ But don't worry, even if he hits one of your boats, it's not going to sink. Exce
 If it's a two, three our four-block-boat, he also have to shoot the other parts of your boat.
 
 ### How the game Ends
-The first to sink all the opposing boats wins.
+The first to sink all the opposing boats wins. <br>
+When you want to clear your playing board, you can press the "Reset" -button. <br> 
+And if you want to play again, you can press the "New Game" -button.
