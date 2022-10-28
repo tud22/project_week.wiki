@@ -80,7 +80,7 @@
 **Completed Tasks**
 - last group-meeting
 - Bug fixing
-- ...
+- last changes on documentation
 - ...
 
 **Results Friday**
