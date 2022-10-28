@@ -1,3 +1,5 @@
+
+![ofjgtr](https://user-images.githubusercontent.com/115714438/198595464-bb3088bd-8d9a-4bdb-8356-309f07d96572.jpg)
 **Attendees:** <br> - Florian Mros, Florian Herold <br> - Tim Stache, Richard Rasch <br>
 <br>
 **Documented by:** <br> - Florian Herold <br>
